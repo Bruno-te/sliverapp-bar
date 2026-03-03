@@ -1,16 +1,17 @@
-# sliverapp
+# Flutter SliverAppBar Demo
 
-A new Flutter project.
+## One-Line Description
+A scroll-aware Flutter AppBar that expands, collapses, and stays pinned while scrolling.
 
-## Getting Started
+## Run Instructions
+1. Clone the repository:
+```bash
+git clone <your-repo-url>
 
-This project is a starting point for a Flutter application.
+cd sliverapp
+flutter pub get
+flutter run
 
-A few resources to get you started if this is your first Flutter project:
+you get the widget running.
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
-
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+![SliverAppBar Demo](lib/assets/screenshot/screenshot2.png)
